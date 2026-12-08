@@ -4,6 +4,7 @@ JumpORF is a Python-based command-line pipeline for the identification of the tr
 The pipeline combines protein domain-based TE identification, family-wise boundary detection algorithm (FWBDA) and structural feature detection to identify candidate TE insertions. Subsequently, gene prediction and protein-level clustering are used to identify and characterize additional protein-coding sequences within annotated elements.
 
 ## Workflow
+![JumpORF workflow](jumporf_pipe_paper.png)
 
 ## Installation
 Requirements:
@@ -86,4 +87,5 @@ jump_orf JumpORF \
 | `prefix.aORF.clusters` | Passed filtering criteria output cluster-aORF pairs | `tab-separated` |
 | `prefix.aORF.clustered.faa` | Passed filtering criteria aORF protein sequences | `fasta` |
 
-
+## Contact and support
+Please, feel free to open an issue if you have any suggestions or having a problem during running/installation!
