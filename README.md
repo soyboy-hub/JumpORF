@@ -53,6 +53,8 @@ jump_orf JumpORF \
 | `--overwrite` | Overwrites an existing output directory. |
 | `--debug` | Retains temporary files and directories for debugging purposes. |
 
+Note: The available list of gene models for AUGUSTUS tool can be fetched using `docker run jump_orf augustus --species=help`. The AUGUSTUS gene model set is placed at `JumpORF/module/augustus_config` and can be updated using standard AUGUSTUS training procedure for the new species: https://bioinf.uni-greifswald.de/webaugustus/training/create. 
+
 Note: If the specified output directory already exists, JumpORF terminates unless --overwrite is provided.
 
 ## Testing the installation
