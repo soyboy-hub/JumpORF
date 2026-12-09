@@ -4,6 +4,7 @@ JumpORF is a Python-based command-line pipeline for the identification of the tr
 The pipeline combines protein domain-based TE identification, family-wise boundary detection algorithm (FWBDA) and structural feature detection to identify candidate TE insertions. Subsequently, gene prediction and protein-level clustering are used to identify and characterize additional protein-coding sequences within annotated elements.
 
 ## Workflow
+![JumpORF workflow](jumporf_pipe_paper.png)
 
 ## Installation
 Requirements:
@@ -52,6 +53,8 @@ jump_orf JumpORF \
 | `--overwrite` | Overwrites an existing output directory. |
 | `--debug` | Retains temporary files and directories for debugging purposes. |
 
+Note: The available list of gene models for AUGUSTUS tool can be fetched using `docker run jump_orf augustus --species=help`. The AUGUSTUS gene model set is placed at `JumpORF/module/augustus_config` and can be updated using standard AUGUSTUS training procedure for the new species: https://bioinf.uni-greifswald.de/webaugustus/training/create. 
+
 Note: If the specified output directory already exists, JumpORF terminates unless --overwrite is provided.
 
 ## Testing the installation
@@ -86,4 +89,5 @@ jump_orf JumpORF \
 | `prefix.aORF.clusters` | Passed filtering criteria output cluster-aORF pairs | `tab-separated` |
 | `prefix.aORF.clustered.faa` | Passed filtering criteria aORF protein sequences | `fasta` |
 
-
+## Contact and support
+Please, feel free to open an issue if you have any suggestions or having a problem during running/installation!
